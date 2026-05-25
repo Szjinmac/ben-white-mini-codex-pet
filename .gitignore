@@ -1,0 +1,9 @@
+# Local hatch-pet working artifacts
+ben-white-mini-run/
+
+# macOS
+.DS_Store
+
+# Editor and temporary files
+*.tmp
+*.bak
