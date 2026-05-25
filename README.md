@@ -1,8 +1,10 @@
-# Benny Backline
+# Benny Backline - Arsenal-Inspired Codex Pet
 
-An unofficial Codex pet inspired by Ben White's calm Arsenal full-back energy.
+An unofficial **Codex pet** inspired by Ben White's calm Arsenal full-back energy.
 
-The pet is a stylized mini toy footballer with a red-and-white kit, short light-brown hair, and compact desktop-pet proportions. It avoids readable logos, crests, jersey numbers, and official marks.
+Benny Backline is a stylized animated desktop pet for Codex: a mini toy footballer with a red-and-white kit, short light-brown hair, and compact desktop-pet proportions. It is designed for people searching for **Codex pets**, **Arsenal pets**, **football pets**, or a **Ben White inspired Codex pet**.
+
+It avoids readable logos, crests, jersey numbers, and official marks.
 
 ![Benny Backline contact sheet](assets/contact-sheet.png)
 
@@ -30,6 +32,37 @@ Then restart Codex or reopen the pet selector.
 - `ben-white-mini-package/spritesheet.webp` - 9-state animated spritesheet.
 - `assets/contact-sheet.png` - QA contact sheet.
 - `assets/*.gif` - lightweight motion previews.
+
+## Discoverability
+
+Suggested GitHub repository description:
+
+> Unofficial Arsenal-inspired Ben White Codex pet: an animated football desktop pet for Codex.
+
+Suggested GitHub topics:
+
+```text
+codex
+codex-pet
+codex-pets
+arsenal
+arsenal-fc
+ben-white
+football
+soccer
+desktop-pet
+animated-pet
+spritesheet
+webp
+```
+
+Search phrases this project is meant to match:
+
+- Codex pets
+- Arsenal Codex pet
+- Ben White Codex pet
+- football desktop pet
+- animated Codex pet spritesheet
 
 ## Validation
 
